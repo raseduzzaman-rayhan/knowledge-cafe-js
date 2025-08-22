@@ -1,0 +1,185 @@
+[
+    {
+        "id": 1,
+        "cover": "https://i.ibb.co/84Zfw2n/1.jpg",
+        "title": "Top 10 ES6 Features You Must Know",
+        "author_img": "https://i.ibb.co/VvLNdLL/boy1.png",
+        "author": "Hamza Sohail",
+        "posted_date": "September 15, 2023",
+        "reading_time": 5,
+        "hashtags": [
+            "beginners",
+            "es6"
+        ]
+    },
+    {
+        "id": 2,
+        "cover": "https://i.ibb.co/6N2dgnZ/2.png",
+        "title": "JavaScript Objects for Absolute Beginners: A Fun Introduction",
+        "author_img": "https://i.ibb.co/7rFSJx5/girl1.jpg",
+        "author": "Sajal Ali",
+        "posted_date": "August 28, 2023",
+        "reading_time": 4,
+        "hashtags": [
+            "javascript",
+            "coding",
+            "dev"
+        ]
+    },
+    {
+        "id": 3,
+        "cover": "https://i.ibb.co/RzGzcPg/3.png",
+        "title": "Component lifecycle in React — Class component vs Functional component",
+        "author_img": "https://i.ibb.co/vwGwnhT/boy2.jpg",
+        "author": "Feroze Khan",
+        "posted_date": "July 10, 2023",
+        "reading_time": 10,
+        "hashtags": [
+            "mid_level",
+            "react"
+        ]
+    },
+    {
+        "id": 4,
+        "cover": "https://i.ibb.co/vvTfkcv/4.jpg",
+        "title": "Free images and resources collection for website",
+        "author_img": "https://i.ibb.co/Sn7zB4q/girl2.jpg",
+        "author": "Anmol Baloch",
+        "posted_date": "June 5, 2023",
+        "reading_time": 9,
+        "hashtags": [
+            "development",
+            "resources"
+        ]
+    },
+    {
+        "id": 5,
+        "cover": "https://i.ibb.co.com/7xDMNbSZ/Java-Script-Concepts-to-Know-Before-Learning-React.png",
+        "title": "Top 10 ES6 Features You Must Know",
+        "author_img": "https://i.ibb.co/VvLNdLL/boy1.png",
+        "author": "Hamza Sohail",
+        "posted_date": "September 15, 2023",
+        "reading_time": 5,
+        "hashtags": [
+            "beginners",
+            "es6"
+        ]
+    },
+    {
+        "id": 6,
+        "cover": "https://i.ibb.co.com/1fS22RT6/6-Best-Javascript-Frameworks-for-2025-6a8c296e26.png",
+        "title": "Understanding Async/Await in JavaScript",
+        "author_img": "https://i.ibb.co/Sn7zB4q/girl2.jpg",
+        "author": "Ayesha Khan",
+        "posted_date": "October 1, 2023",
+        "reading_time": 6,
+        "hashtags": [
+            "javascript",
+            "async"
+        ]
+    },
+    {
+        "id": 7,
+        "cover": "https://i.ibb.co.com/PZKg29Nc/top-javascript-trends-to-follow-in-2025.jpg",
+        "title": "Mastering React Hooks: A Complete Guide",
+        "author_img": "https://i.ibb.co/VvLNdLL/boy1.png",
+        "author": "Adnan Farooq",
+        "posted_date": "October 20, 2023",
+        "reading_time": 8,
+        "hashtags": [
+            "react",
+            "hooks"
+        ]
+    },
+    {
+        "id": 8,
+        "cover": "https://i.ibb.co.com/Qy6hb03/10-Java-Script-Concepts-You-Must-Master-Before-Learning-React-fa4d4de0b5.png",
+        "title": "How to Build REST APIs with Node.js",
+        "author_img": "https://i.ibb.co/Sn7zB4q/girl2.jpg",
+        "author": "Sadia Rahman",
+        "posted_date": "November 2, 2023",
+        "reading_time": 7,
+        "hashtags": [
+            "nodejs",
+            "api"
+        ]
+    },
+    {
+        "id": 9,
+        "cover": "https://i.ibb.co.com/Qy6hb03/10-Java-Script-Concepts-You-Must-Master-Before-Learning-React-fa4d4de0b5.png",
+        "title": "Understanding Flexbox in CSS",
+        "author_img": "https://i.ibb.co/VvLNdLL/boy3.png",
+        "author": "Rafid Ahmed",
+        "posted_date": "November 18, 2023",
+        "reading_time": 4,
+        "hashtags": [
+            "css",
+            "flexbox"
+        ]
+    },
+    {
+        "id": 10,
+        "cover": "https://i.ibb.co.com/7xDMNbSZ/Java-Script-Concepts-to-Know-Before-Learning-React.png",
+        "title": "Getting Started with TypeScript",
+        "author_img": "https://i.ibb.co/Sn7zB4q/girl2.jpg",
+        "author": "Maya Noor",
+        "posted_date": "December 1, 2023",
+        "reading_time": 5,
+        "hashtags": [
+            "typescript",
+            "beginners"
+        ]
+    },
+    {
+        "id": 11,
+        "cover": "https://i.ibb.co.com/PZKg29Nc/top-javascript-trends-to-follow-in-2025.jpg",
+        "title": "State Management in React with Redux",
+        "author_img": "https://i.ibb.co/VvLNdLL/boy4.png",
+        "author": "Hassan Ali",
+        "posted_date": "December 12, 2023",
+        "reading_time": 9,
+        "hashtags": [
+            "react",
+            "redux"
+        ]
+    },
+    {
+        "id": 12,
+        "cover": "https://i.ibb.co.com/1fS22RT6/6-Best-Javascript-Frameworks-for-2025-6a8c296e26.png",
+        "title": "Introduction to Tailwind CSS",
+        "author_img": "https://i.ibb.co/VvLNdLL/boy4.png",
+        "author": "Faria Jahan",
+        "posted_date": "January 5, 2024",
+        "reading_time": 6,
+        "hashtags": [
+            "css",
+            "tailwind"
+        ]
+    },
+    {
+        "id": 13,
+        "cover": "https://i.ibb.co.com/HpLc8pv7/Top-10-Java-Script-Frameworks-ACTE.webp",
+        "title": "MongoDB Basics for Beginners",
+        "author_img": "https://i.ibb.co/Sn7zB4q/girl2.jpg",
+        "author": "Zubair Hasan",
+        "posted_date": "January 20, 2024",
+        "reading_time": 7,
+        "hashtags": [
+            "mongodb",
+            "database"
+        ]
+    },
+    {
+        "id": 14,
+        "cover": "https://i.ibb.co.com/mVZgXXGg/Yellow-and-Purple-Geometric-Covid-19-General-Facts-Twitter-Post-3.jpg",
+        "title": "A Guide to Next.js for React Developers",
+        "author_img": "https://i.ibb.co/Sn7zB4q/girl2.jpg",
+        "author": "Nadia Chowdhury",
+        "posted_date": "February 2, 2024",
+        "reading_time": 8,
+        "hashtags": [
+            "nextjs",
+            "react"
+        ]
+    }
+]
